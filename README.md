@@ -162,9 +162,9 @@ Building this platform served as a practical application of complex web concepts
 ## 👨‍💻 Author
 
 **Rohan Gupta**
-- **GitHub:** [github.com/rohan-gupta](https://github.com/your-placeholder)
-- **LinkedIn:** [linkedin.com/in/rohan-gupta](https://linkedin.com/in/your-placeholder)
-- **Email:** rohan.gupta@example.com
+- **GitHub:** [github.com/rohanG2607](https://github.com/rohanG2607)
+- **LinkedIn:** [linkedin.com/in/rohan-gupta2607](https://linkedin.com/in/rohan-gupta2607)
+- **Email:** rohangupta2607@gmail.com
 
 <br>
 
